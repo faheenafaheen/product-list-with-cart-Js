@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="container">
+      <h1>Desserts</h1>
+
+      <div class="row">
+        <div class="col-12 col-lg-9">
+          <!--row 1-->
+          <div class="row g-2">
+            <!--card 1-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img src="assets/images/image-waffle-desktop.jpg" class="dessert-img" alt="waffle">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Waffle</p>
+                    <p class="dessert-breif">Waffle with Berries</p>
+                    <p class="fw-bold price">$6.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--card 2-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-creme-brulee-desktop.jpg" alt="creme brulee">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Crème Brûlée</p>
+                    <p class="dessert-breif">Vanilla Bean Crème Brûlée</p>
+                    <p class="fw-bold price">$7.00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--card 3-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-macaron-desktop.jpg" alt="macaron">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Macaron</p>
+                    <p class="dessert-breif">Macaron Mix of Five</p>
+                    <p class="fw-bold price">$8.00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- </div> -->
+
+            <!--row 2-->
+            <!-- <div class="row"> -->
+            <!--card 4-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-tiramisu-desktop.jpg" alt="tiramisu">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Tiramisu</p>
+                    <p class="dessert-breif">Classic Tiramisu</p>
+                    <p class="fw-bold price">$5.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--card 5-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-baklava-desktop.jpg" alt="macaron">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Baklava</p>
+                    <p class="dessert-breif">Pistachio Baklava</p>
+                    <p class="fw-bold price">$ 5.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--card 6-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-meringue-desktop.jpg" alt="macaron">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Pie</p>
+                    <p class="dessert-breif">Lemon Meringue Pie</p>
+                    <p class="fw-bold price">$ 5.00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- </div> -->
+
+            <!--row 3-->
+            <!-- <div class="row"> -->
+            <!--card 7-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-cake-desktop.jpg" alt="macaron">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Cake</p>
+                    <p class="dessert-breif">Red Velvet Cake</p>
+                    <p class="fw-bold price">$ 4.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--card 8-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-brownie-desktop.jpg" alt="macaron">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Brownie</p>
+                    <p class="dessert-breif">Salted Caramel Brownie</p>
+                    <p class="fw-bold price">$ 5.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--card 9-->
+            <div class="col-12 col-sm-6 col-md-4 col-xl-3">
+              <div class="card">
+                <div class="card-container">
+                  <div class="img-btn">
+                    <img class="dessert-img" src="assets/images/image-panna-cotta-desktop.jpg" alt="macaron">
+                    <div class="img-cart quantity-selector">
+                      <button><img src="assets/images/icon-add-to-cart.svg" alt="cart">Add to Cart</button>
+                    </div>
+                  </div>
+                  <div class="text-price mt-3">
+                    <p class="dessert-name">Panna Cotta</p>
+                    <p class="dessert-breif">Vanilla Panna Cotta</p>
+                    <p class="fw-bold price">$ 6.50</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- </div> -->
+          </div>
+        </div>
+
+        <!--cart-container-->
+        <div class="col-12 col-lg-3 cart-container">
+          <div class="card">
+            <h4>Your Cart (0)</h4>
+            <div id="cart-box" class="item-cart">
+              <img src="assets/images/illustration-empty-cart.svg" alt="empty">
+              <p>Your added items will appear here</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="your-order-container hidden" id="your-order-container">
+    <div class="your-orders">
+      <div class="card order-card p-3">
+        <div class="confirmation-content">
+          <img src="assets/images/icon-order-confirmed.svg" alt="order-confirmed">
+          <h2>Order Confirmed</h2>
+          <p>we hope you enjoy your food!</p>
+        </div>
+        <div id="order-summary"></div>
+        <div class="new-order-div pt-3">
+          <button class="new-order-btn rounded-pill w-100">Start New Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Faheena</a>.
+  </div>
+  <script src="index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
